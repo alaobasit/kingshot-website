@@ -1,0 +1,455 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+#navbar {
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1a1a;
+    /* deep charcoal */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+#navbar .logo img {
+    height: 60px;
+    /* adjust based on your logo */
+    width: auto;
+}
+
+#navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+#navbar nav ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+#navbar nav ul li a:hover {
+    color: #ff6f00;
+    /* accent orange */
+}
+
+.lang-switch select {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    background: url('./assets/images/hero-photo.jpg') center/cover no-repeat;
+    /* your actual hero image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #fff;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.btn {
+    padding: 12px 35px;
+    background-color: #ffdd59;
+    color: #111;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e6c200;
+}
+
+/* Services Section */
+#services {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: #ffdd59;
+}
+
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Base card styling */
+.service-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.service-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Sub-list styling for Videography */
+.service-card ul {
+    list-style: none;
+    padding-left: 15px;
+    margin: 0;
+}
+
+.service-card ul li {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.service-card ul li::before {
+    content: "🎥";
+    /* video camera icon */
+    position: absolute;
+    left: 0;
+    font-size: 0.95rem;
+    color: #ffe66d;
+    /* highlight color for bullets */
+}
+
+/* Unique background colors for each service */
+.pink {
+    background: #ff6b81;
+}
+
+.orange {
+    background: #ff9f43;
+}
+
+.turquoise {
+    background: #1dd1a1;
+}
+
+.purple {
+    background: #5f27cd;
+}
+
+.green {
+    background: #10ac84;
+}
+
+.blue {
+    background: #3498db;
+}
+
+/* Videography card */
+
+
+/* Basic reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: url('your-background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Portfolio section titles */
+.portfolio-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 40px 0 20px;
+    color: #222;
+}
+
+/* Navigation */
+#portfolio-nav {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px 0;
+    z-index: 100;
+}
+
+#portfolio-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+#portfolio-nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#portfolio-nav a:hover {
+    color: #e91e63;
+}
+
+#mini-bio {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.bio-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.bio-text {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#portraits .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 0 20px 40px;
+}
+
+#portraits .grid-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#portraits .grid-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#events .masonry {
+    column-count: 3;
+    column-gap: 15px;
+}
+
+#events .masonry img {
+    width: 100%;
+     height: 350px;
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#events .masonry img:hover {
+    transform: scale(1.05);
+}
+
+#products .carousel-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+
+#products .carousel-container::-webkit-scrollbar {
+    height: 8px;
+}
+ 
+#products .carousel-container::-webkit-scrollbar-thumb {
+    background: #e91e63;
+    border-radius: 4px;
+}
+
+#products .carousel-container img {
+    flex: 0 0 300px;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+#products .carousel-container img:hover {
+    transform: scale(1.05);
+}
+
+#lifestyle .fullwidth-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0px;
+    padding: 0 20px 60px;
+}
+
+#lifestyle .fullwidth-container img {
+    width: 100%;
+    height: 100%;
+    grid-column: 2.2;
+    object-fit: cover;
+    margin-bottom: -50px;
+    /* overlapping effect */
+    transition: transform 0.3s;
+}
+
+#lifestyle .fullwidth-container img:hover {
+    transform: scale(1.03);
+}
+
+#videography .video-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 0 20px 60px;
+}
+
+#videography .video-container video {
+    width: 100%;
+    height: 100%;
+    grid-row: 2.2;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#videography .video-container video:hover {
+    transform: scale(1.05);
+}
+
+
+
+/* About Section */
+#about {
+    padding: 100px 50px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    color: #ffdd59;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+/* Contact Section */
+#contact {
+    padding: 100px 50px;
+    background: #fffae6;
+    text-align: center;
+    color: #111;
+}
+
+#contact h2 {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: #fff;
+    font-weight: 600;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 1.2rem;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe57;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 30px 50px;
+    color: #ccc;
+}
+
+footer a {
+    color: #ffdd59;
+    margin: 0 10px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+
+    #about {
+        flex-direction: column;
+    }
+}
